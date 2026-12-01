@@ -1,4 +1,5 @@
 """Create dayNN.py from template.py, e.g. python new_day.py 1"""
+
 import sys
 from pathlib import Path
 
