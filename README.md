@@ -1,11 +1,14 @@
-# Advent of Code 2026
+# Advent of Code
 
-My solutions to [Advent of Code 2026](https://adventofcode.com/2026), in plain Python (standard library only).
+My solutions to [Advent of Code](https://adventofcode.com), in plain Python (standard library only). One folder per year:
+
+- [2026](2026)
 
 ## Usage
 
 ```
-python new_day.py 1           # create day01.py from template.py
+cd 2026
+python new_day.py 1           # create day01.py and an empty inputs/day01.txt
 python day01.py               # run it on inputs/day01.txt
 python day01.py example.txt   # run it on another file, such as the puzzle's example
 ```
